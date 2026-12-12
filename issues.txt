@@ -1,0 +1,11 @@
+ISSUES - frontendAWS (MVC Dashboard Personalizable)
+===================================================
+
+[ ] 1. Configurar frontend/src/config/ (URL de API Gateway, region us-east-2, configuracion AWS Cognito).
+[ ] 2. Definir modelos/tipos en frontend/src/models/ (metrics, logs, services, dashboards, alerts).
+[ ] 3. Implementar layouts y paginas principales en frontend/src/views/layouts/ y frontend/src/views/pages/.
+[ ] 4. Crear widgets personalizables en frontend/src/views/widgets/ (logs, usage, requests, errors, ai_copilot).
+[ ] 5. Implementar controllers MVC en frontend/src/controllers/ (dashboard, metrics, connectors, auth, polling).
+[ ] 6. Implementar simulador de incidentes en frontend/src/controllers/simulator/ para demo en vivo.
+[ ] 7. Configurar cliente HTTP y descargas S3 por URLs prefirmadas en frontend/src/services/ (api, storage).
+[ ] 8. Preparar build y despliegue en AWS Amplify o S3 + CloudFront.
